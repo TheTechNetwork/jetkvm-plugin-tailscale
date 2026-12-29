@@ -10,18 +10,18 @@ import (
 	"os/signal"
 	"path"
 
-	"github.com/caarlos0/env"
+	"github.com/caarlos0/env/v11"
 	"github.com/gwatts/rootcerts"
 	"github.com/sourcegraph/jsonrpc2"
 	"github.com/tutman96/jetkvm-plugin-tailscale/plugin"
-	"tailscale.com/client/tailscale"
+	"tailscale.com/client/local"
 	"tailscale.com/tsnet"
 )
 
 type PluginImpl struct {
 	client          *jsonrpc2.Conn
 	tailscaleServer *tsnet.Server
-	tailscaleClient *tailscale.LocalClient
+	tailscaleClient *local.Client
 }
 
 var version = "dev"

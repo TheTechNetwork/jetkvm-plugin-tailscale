@@ -7,7 +7,7 @@ import (
 	"net"
 	"time"
 
-	"github.com/pion/turn/v4"
+	"github.com/pion/turn/v5"
 )
 
 func (p *PluginImpl) waitForIP(ctx context.Context) (net.IP, error) {
@@ -46,12 +46,12 @@ func (p *PluginImpl) CreateTurnServer(ctx context.Context) (*turn.Server, error)
 	key := turn.GenerateAuthKey("username", "pion.ly", "password")
 	s, err := turn.NewServer(turn.ServerConfig{
 		Realm: "pion.ly",
-		AuthHandler: func(username string, realm string, srcAddr net.Addr) ([]byte, bool) {
-			log.Printf("Authenticating %s", username)
-			if username == "username" {
-				return key, true
+		AuthHandler: func(ra *turn.RequestAttributes) (string, []byte, bool) {
+			log.Printf("Authenticating %s", ra.Username)
+			if ra.Username == "username" {
+				return ra.Username, key, true
 			}
-			return nil, false
+			return "", nil, false
 		},
 		PacketConnConfigs: []turn.PacketConnConfig{
 			{
