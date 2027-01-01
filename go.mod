@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/caarlos0/env/v11 v11.4.2
-	github.com/gwatts/rootcerts v0.0.0-20261201185426-76cd0c1a2e51
+	github.com/gwatts/rootcerts v0.0.0-20270101183737-4f9ee135b3c5
 	github.com/pion/turn/v5 v5.1.5
 	github.com/sourcegraph/jsonrpc2 v0.2.5
 	tailscale.com v1.106.8

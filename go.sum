@@ -107,6 +107,8 @@ github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674 h1:JeSE6pjso5T
 github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674/go.mod h1:r4w70xmWCQKmi1ONH4KIaBptdivuRPyosB9RmPlGEwA=
 github.com/gwatts/rootcerts v0.0.0-20261201185426-76cd0c1a2e51 h1:ckbqiJwtaECz1uXLr/koa1z1KgP6jOxe3vVBbl9xDlg=
 github.com/gwatts/rootcerts v0.0.0-20261201185426-76cd0c1a2e51/go.mod h1:5Kt9XkWvkGi2OHOq0QsGxebHmhCcqJ8KCbNg/a6+n+g=
+github.com/gwatts/rootcerts v0.0.0-20270101183737-4f9ee135b3c5 h1:Tq7fCFRXFq4G0eYxWCxjhuMHKI4gDDGF83SGIXgVEyU=
+github.com/gwatts/rootcerts v0.0.0-20270101183737-4f9ee135b3c5/go.mod h1:5Kt9XkWvkGi2OHOq0QsGxebHmhCcqJ8KCbNg/a6+n+g=
 github.com/hdevalence/ed25519consensus v0.2.0 h1:37ICyZqdyj0lAZ8P4D1d1id3HqbbG1N3iBb1Tb4rdcU=
 github.com/hdevalence/ed25519consensus v0.2.0/go.mod h1:w3BHWjwJbFU29IRHL1Iqkw3sus+7FctEyM4RqDxYNzo=
 github.com/huin/goupnp v1.3.0 h1:UvLUlWDNpoUdYzb2TCn+MuTWtcjXKSza2n6CBdQ0xXc=
